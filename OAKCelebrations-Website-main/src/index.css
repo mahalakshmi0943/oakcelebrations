@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Define your custom theme using the @theme directive */
+@theme {
+  --color-brand-green: #084F3F;
+  --color-brand-beige: #E6DDC4;
+  --color-brand-gold: #B79148;
+  --color-brand-navy: #132F41;
+
+  /* You can also extend other things, like fonts */
+  /* --font-family-sans: "Inter", sans-serif; */
+}
+
+#root{
+    background-color: #E6DDC4;
+}

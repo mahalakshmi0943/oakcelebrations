@@ -1,0 +1,41 @@
+Past Events Data
+   <div className="relative mt-2 pt-2 border-t border-gray-200">
+                  <span className="block px-4 py-2 text-sm text-gray-700 font-semibold">
+                    Past Events
+                  </span>
+
+                  {/* Nested List Below */}
+                  <div className="pl-4 border-l-2 border-blue-200">
+                    <a
+                      href="/golden-jubilee"
+                      className="block px-6 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-800"
+                    >
+                      Golden Jubilee Celebrations
+                    </a>
+                    <a
+                      href="/platinum-jubilee"
+                      className="block px-6 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-800"
+                    >
+                      Platinum Jubilee Celebrations
+                    </a>
+                  </div>
+                </div>
+
+  {/*Past Events Mobile View  */}
+                    <span className="block px-4 py-2 text-sm text-gray-700">Past Events</span>
+                    <div className="pl-4 space-y-1 bg-gray-100">
+                      <a
+                        href="/golden-jubilee"
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className="block px-4 py-2 text-sm text-gray-700 hover:bg-green-600 hover:text-white"
+                      >
+                        Golden Jubilee
+                      </a>
+                      <a
+                        href="/platinum-jubilee"
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className="block px-4 py-2 text-sm text-gray-700 hover:bg-green-600 hover:text-white"
+                      >
+                        Platinum Jubilee
+                      </a>
+                    </div>
